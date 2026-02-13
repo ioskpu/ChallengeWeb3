@@ -4,7 +4,7 @@ require("@nomiclabs/hardhat-truffle5");
 /** @type {import("hardhat/config").HardhatUserConfig} */
 const config = {
   solidity: {
-    version: "0.7.0",
+    version: "0.8.33",
     settings: {
       optimizer: { enabled: true, runs: 200 }
     }
